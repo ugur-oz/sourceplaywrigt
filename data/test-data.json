@@ -1,0 +1,42 @@
+{
+  "messages": {
+    "lockedOutError": "Sorry, this user has been locked out.",
+    "productsTitle": "Products",
+    "checkoutCompleteHeader": "Thank you for your order!",
+    "loginInvalidCredentials": "Epic sadface: Username and password do not match any user in this service",
+    "loginUserRequired": "Epic sadface: Username is required",
+    "loginPasswordRequired": "Epic sadface: Password is required",
+    "checkoutFirstNameRequired": "Error: First Name is required",
+    "checkoutLastNameRequired": "Error: Last Name is required",
+    "checkoutPostalCodeRequired": "Error: Postal Code is required"
+  },
+  "checkout": {
+    "firstName": "Shop",
+    "lastName": "Owner",
+    "postalCode": "34000"
+  },
+  "inventory": {
+    "inventoryUrlPath": "/inventory.html",
+    "sortValueNameDesc": "za",
+    "sortLabelNameDesc": "Name (Z to A)",
+    "sortValueNameAsc": "az",
+    "sortLabelNameAsc": "Name (A to Z)",
+    "sortValuePriceLowHigh": "lohi",
+    "sortLabelPriceLowHigh": "Price (low to high)",
+    "sortValuePriceHighLow": "hilo",
+    "sortLabelPriceHighLow": "Price (high to low)",
+    "addToCartJacketTestId": "add-to-cart-sauce-labs-fleece-jacket",
+    "itemLinkBackpackTestId": "item-4-title-link",
+    "itemBackToProductsTestId": "back-to-products",
+    "addToCartBackpackTestId": "add-to-cart-sauce-labs-backpack",
+    "removeBackpackTestId": "remove-sauce-labs-backpack",
+    "addToCartBikeLightTestId": "add-to-cart-sauce-labs-bike-light"
+  },
+  "xrayTestKeys": {
+    "authSuccess": "DEMO-101",
+    "authLocked": "DEMO-102",
+    "inventorySort": "DEMO-103",
+    "cartAddRemove": "DEMO-104",
+    "checkoutComplete": "DEMO-105"
+  }
+}
